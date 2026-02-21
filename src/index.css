@@ -1,13 +1,63 @@
-body {
+/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: #0a0a0a;
+  color: white;
+}
+
+/* تحسين المسافات بين الأقسام */
+section {
+  scroll-margin-top: 80px; /* هذا يضمن أن كل قسم يبدأ بعد النافبار عند التمرير إليه */
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #0984e3, #00cec9);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #00cec9, #0984e3);
+}
+
+/* Selection color */
+::selection {
+  background: #0984e3;
+  color: white;
+}
+
+/* تحسين الروابط */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* تحسين الأزرار */
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* تحسين الصور */
+img {
+  max-width: 100%;
+  height: auto;
 }

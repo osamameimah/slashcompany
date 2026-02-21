@@ -1,0 +1,227 @@
+/* components/Services/Services.module.css (محدث) */
+.services {
+  padding: 5rem 5%;
+  background: #0a0a0a;
+  position: relative;
+  overflow: hidden;
+}
+
+.services::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #0984e3, transparent);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, #0984e3, #00cec9);
+}
+
+.sectionSubtitle {
+  text-align: center;
+  color: #b2bec3;
+  font-size: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.serviceCard {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  height: 400px;
+}
+
+.cardGlow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.2;
+  transition: opacity 0.3s ease;
+}
+
+.serviceCard:hover .cardGlow {
+  opacity: 0.4;
+}
+
+.cardContent {
+  position: relative;
+  z-index: 2;
+  background: rgba(20, 20, 30, 0.8);
+  backdrop-filter: blur(10px);
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.iconWrapper {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.icon {
+  font-size: 3rem;
+  display: block;
+}
+
+.aiTag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: rgba(9, 132, 227, 0.3);
+  backdrop-filter: blur(5px);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cardContent h3 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.cardContent p {
+  color: #b2bec3;
+  line-height: 1.6;
+  margin-bottom: auto;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.learnMore {
+  color: #0984e3;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: gap 0.3s ease;
+}
+
+.learnMore:hover {
+  gap: 1rem;
+}
+
+.arrow {
+  font-size: 1.2rem;
+}
+
+.metrics {
+  display: flex;
+  gap: 1rem;
+}
+
+.metric {
+  text-align: right;
+}
+
+.metricValue {
+  display: block;
+  color: #ffd700;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.metricLabel {
+  color: #b2bec3;
+  font-size: 0.8rem;
+}
+
+.aiStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.statCard {
+  background: rgba(20, 20, 30, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+}
+
+.statIcon {
+  font-size: 2.5rem;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  color: white;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.statDesc {
+  color: #b2bec3;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .aiStats {
+    grid-template-columns: 1fr;
+  }
+}

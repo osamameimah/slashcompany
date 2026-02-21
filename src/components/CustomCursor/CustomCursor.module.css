@@ -1,0 +1,52 @@
+/* components/CustomCursor/CustomCursor.module.css */
+.cursor {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #0984e3;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transition: all 0.1s ease;
+  transition-property: width, height, border, transform;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+}
+
+.cursorDot {
+  width: 8px;
+  height: 8px;
+  background: #0984e3;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transition: 0.15s;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+}
+
+.clicked {
+  width: 30px;
+  height: 30px;
+  border-color: #ffd700;
+}
+
+.linkHovered {
+  width: 60px;
+  height: 60px;
+  border-color: #ffd700;
+  background: rgba(9, 132, 227, 0.1);
+  backdrop-filter: blur(2px);
+}
+
+.hidden {
+  opacity: 0;
+}
+
+@media (max-width: 768px) {
+  .cursor,
+  .cursorDot {
+    display: none;
+  }
+}
